@@ -3,7 +3,9 @@
 
 Collect ten coins in each of five levels. The first gives you two minutes, and the others give you 135 seconds. Navigate a woodland obstacle course while avoiding moving hazards that take time off the clock.
 
-![Coin Rush 3D gameplay](Gameplay.png)
+<a href="./Gameplay.png?raw=true"><img src="./Gameplay.png" alt="Coin Rush 3D gameplay" width="720"></a>
+
+[Open full-resolution gameplay screenshot](./Gameplay.png?raw=true)
 
 ## How to play
 
@@ -34,4 +36,4 @@ The C# files above are included for quick review. The ZIP contains the full proj
 
 ## Screenshots
 
-![Coin Rush 3D menu](Menu.png)
+<a href="./Menu.png?raw=true"><img src="./Menu.png" alt="Coin Rush 3D menu" width="720"></a>
