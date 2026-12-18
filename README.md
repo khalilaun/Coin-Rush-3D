@@ -1,6 +1,8 @@
 # Coin Rush 3D
 **A timed 3D coin collection game** · Unity 6 · C# · Khalil Aun
 
+**[Download for Mac](https://github.com/khalilaun/Coin-Rush-3D/releases/download/v1.0.0/Coin-Rush-3D-Mac.zip)** · Unzip and open the app. Unity is not required.
+
 Collect ten coins in each of five levels. The first gives you two minutes, and the others give you 135 seconds. Navigate a woodland obstacle course while avoiding moving hazards that take time off the clock.
 
 <a href="./Gameplay.png?raw=true"><img src="./Gameplay.png" alt="Coin Rush 3D gameplay" width="720"></a>
